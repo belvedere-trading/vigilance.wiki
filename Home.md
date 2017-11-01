@@ -1,1 +1,4 @@
-Welcome to the vigilance wiki!
+# Default quality suites
+
+* [[Cobertura]]
+* [[Doxygen]]
